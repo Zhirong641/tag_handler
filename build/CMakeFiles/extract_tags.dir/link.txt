@@ -1,0 +1,1 @@
+/usr/bin/c++ -std=c++17 -msse3 -fopenmp -Wall -Wextra CMakeFiles/extract_tags.dir/main.cpp.o -o extract_tags  -lstdc++fs 
