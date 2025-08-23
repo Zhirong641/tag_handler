@@ -11,6 +11,8 @@ else()
   set(CMAKE_CXX_FLAGS_DEBUG "-g -O0")
 endif()
 
+include_directories(${CMAKE_SOURCE_DIR})
+
 find_package(FlexiMath REQUIRED)
 list(APPEND REQUIRED_LIBS FlexiMath::FlexiMath)
 
