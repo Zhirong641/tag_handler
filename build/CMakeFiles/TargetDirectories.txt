@@ -1,3 +1,0 @@
-/mnt/shared/source/extract_tags/build/CMakeFiles/extract_tags.dir
-/mnt/shared/source/extract_tags/build/CMakeFiles/edit_cache.dir
-/mnt/shared/source/extract_tags/build/CMakeFiles/rebuild_cache.dir
